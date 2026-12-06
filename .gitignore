@@ -1,0 +1,36 @@
+# Dataset (ASVspoof 2019 LA is ~7 GB; download it from the official page, don't commit it)
+LA/
+LA.zip
+*.zip
+*.flac
+*.wav
+*.mp3
+
+# Trained models and outputs
+*.pth
+*.pt
+*.ckpt
+eval_predictions.csv
+predictions.txt
+predictions.csv
+spectrograms/
+runs/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
